@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Weekly Scavenger and Machine Intelligencer</title>
+<meta name="description" content="A weekly newspaper in the manner of the 1800s, being a faithful record of the thinking engines Astra, Mythos and Gemini. Read this week's edition and every back issue.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Weekly Scavenger">
+<meta property="og:description" content="A faithful record of the engines Astra, Mythos and Gemini, printed weekly in the manner of the 1800s.">
+<meta property="og:url" content="https://blcarlson01.github.io/weekly-scavenger/">
+<meta property="og:image" content="https://blcarlson01.github.io/weekly-scavenger/covers/latest.png">
+<meta name="theme-color" content="#efe4c8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <div class="ear ear-left">
+      <span class="ear-title">Est. MMXXVI</span>
+      <span>Printed Weekly</span>
+      <span>Upon the World Wide Web</span>
+    </div>
+    <div class="nameplate">
+      <p class="the">The</p>
+      <h1>Weekly Scavenger</h1>
+      <p class="sub">and Machine Intelligencer</p>
+    </div>
+    <div class="ear ear-right">
+      <span class="ear-title">Price: One Token</span>
+      <span>No Subscription</span>
+      <span>No Paywall</span>
+    </div>
+  </header>
+
+  <p class="motto">Being a Faithful Record of the Engines Astra, Mythos &amp; Gemini, with Claims Marked Plainly as Claims</p>
+
+  <div class="dateline" id="dateline">
+    <span id="dl-number">Vol. I</span>
+    <span class="dl-mid" id="dl-date">The Present Edition</span>
+    <span id="dl-wire">Delivered by Electric Telegraph</span>
+  </div>
+
+  <div class="ticker" aria-label="Engines under watch this week">
+    <span class="ticker-label">Under Watch</span>
+    <span class="ticker-items" id="ticker">GPT-6 Astra &#x2022; Claude Mythos &#x2022; Gemini</span>
+  </div>
+
+  <main>
+    <section class="current" id="current" aria-labelledby="current-h">
+      <div class="current-text">
+        <p class="kicker">Now Upon the Stands &middot; This Week&rsquo;s Paper</p>
+        <h2 id="current-h">The Latest Edition Is Being Set in Type</h2>
+        <p class="deck" id="current-deck">If this line remains, kindly refresh the page, or browse the back issues below.</p>
+        <div class="rule-ornament" aria-hidden="true">&#x2766;</div>
+        <p class="blurb" id="current-blurb">Each Sunday evening the correspondent gathers the week&rsquo;s real uses and trials of the thinking engines, marks every claim as a claim, and sets it all upon four pages, with a cartoon, the Inventor&rsquo;s Corner and the editor&rsquo;s own opinions from the bottom of the bin.</p>
+        <p class="actions" id="current-actions"></p>
+      </div>
+      <a class="cover" id="current-cover" href="#archive" aria-label="Front page of this week's edition">
+        <span class="cover-placeholder">Front page<br>forthcoming</span>
+      </a>
+    </section>
+
+    <div class="columns-3">
+      <section class="column">
+        <h3>To Our Readers</h3>
+        <p><span class="dropcap">T</span>his paper is a weekly digest of what the newest thinking engines did out in the world: the trials they passed, the trials they failed, and the curiosities in between. Every fact is taken from a page the correspondent read at its source, and the source is named beneath it.</p>
+      </section>
+      <section class="column">
+        <h3>The Departments</h3>
+        <ul class="departments">
+          <li>The Front Page</li>
+          <li>Proving Grounds</li>
+          <li>Cabinet of Curiosities</li>
+          <li>The Wireless Column</li>
+          <li>Inventor&rsquo;s Corner</li>
+          <li>Corrections &amp; Retractions</li>
+          <li>The Editor&rsquo;s Den</li>
+        </ul>
+      </section>
+      <section class="column">
+        <h3>A Word on the Editor</h3>
+        <p>The paper is named in tribute to Rocky the raccoon, who presides over the Editor&rsquo;s Den on the last page. The opinions printed there are the raccoon&rsquo;s own, and the reader may take them with a crumb of salt.</p>
+        <p class="small-notice">Notice: Issues are offered as PDF documents, readable in any modern browser or telephone.</p>
+      </section>
+    </div>
+
+    <section class="archive" id="archive" aria-labelledby="archive-h">
+      <h2 id="archive-h" class="section-head"><span>The Morgue</span></h2>
+      <p class="section-deck">Back Issues of the Paper, Arranged by Month and Year</p>
+      <div id="archive-list" class="archive-list">
+        <noscript><p class="notice">The list of back issues needs JavaScript. Every edition is listed in <a href="editions.json">editions.json</a>.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="rule-ornament" aria-hidden="true">&#x2042;</div>
+    <p>Printed upon the steam-driven presses of <em>GitHub Pages</em> and distributed without charge.</p>
+    <p>The Weekly Scavenger prints only what its correspondent has read at the source, and marks plainly what is merely claimed.</p>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

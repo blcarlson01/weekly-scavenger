@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-20",
+  "number": "Vol. I · No. 2",
+  "date_line": "Sunday Evening, December 20, 2026",
+  "headline": "Shredded Papers From an Island Put Back Together, Says a Student",
+  "deck": "Astra Matches Seventeen Thousand Strips Where the Bureau’s Software Managed Fragments; The Pages Prove to Be Receipts and Checklists",
+  "under_watch": [
+   "GPT-6.3 Astra",
+   "Claude Mythos 5.2",
+   "Gemini 4 Neon"
+  ],
+  "pages": 4,
+  "pdf": "pdfs/The-Weekly-Scavenger-2026-12-20.pdf",
+  "cover": "covers/2026-12-20.png"
+ },
+ {
+  "date": "2026-12-16",
+  "number": "Vol. I · No. 1 · Test Edition",
+  "date_line": "Wednesday Evening, December 16, 2026",
+  "headline": "Astra Takes Up the Microscope",
+  "deck": "Weeks of Molecular Labour Done in Hours, Say Its Makers; The Engine Writes Its Own Instruments When Denied the Usual Ones",
+  "under_watch": [
+   "GPT-6 Astra",
+   "Claude Mythos",
+   "Gemini 4 Neon"
+  ],
+  "pages": 4,
+  "pdf": "pdfs/The-Weekly-Scavenger-2026-12-16.pdf",
+  "cover": "covers/2026-12-16.png"
+ }
+]
