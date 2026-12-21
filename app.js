@@ -42,10 +42,6 @@
       cover.innerHTML = '<img src="' + esc(e.cover) + '" width="300" height="494" alt="Front page of The Weekly Scavenger, ' +
         esc(longDate(e.date)) + '"><span class="cover-caption">The front page, as printed</span>';
     }
-    if (e.under_watch && e.under_watch.length) {
-      $("ticker").textContent = "Under watch this week: " + e.under_watch.join("  \u2022  ") +
-        "  \u2022  Latest edition: " + longDate(e.date) + "  \u2022  All claims marked plainly as claims";
-    }
   }
 
   function showArchive(list) {
