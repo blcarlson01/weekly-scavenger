@@ -13,6 +13,7 @@ claim is marked as a claim.
 - `editions.json`: one entry per edition, newest first.
 - `pdfs/`: each edition as a PDF.
 - `covers/`: a small picture of each edition's front page (`latest.png` is the newest).
+- `favicon.ico`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`: the site icon, a blackletter S.
 - `fonts/`: period typefaces under the SIL Open Font License (see `fonts/LICENSES.md`).
 
 Nothing is built here: GitHub Pages serves the files as they are.
